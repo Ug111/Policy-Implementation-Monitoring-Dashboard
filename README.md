@@ -3,6 +3,13 @@ Policy Implementation Monitoring Dashboard
 A Monitoring, Evaluation and Data Analytics Portfolio Project
 
 1. Project Overview
+## Dashboard Preview
+
+### Dashboard Overview 1
+![Policy Implementation Dashboard Overview 1](06_Screenshots/Policy_Implementation_Dashboard_Overview_1.png)
+
+### Dashboard Overview 2
+![Policy Implementation Dashboard Overview 2](06_Screenshots/Policy_Implementation_Dashboard_Overview_2.png)
 
 The Policy Implementation Monitoring Dashboard is a data analytics and monitoring project developed to demonstrate how policy recommendations, institutional responsibilities, implementation progress and supporting evidence can be tracked through a centralised reporting system.
 
